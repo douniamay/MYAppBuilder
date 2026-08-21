@@ -1,0 +1,8 @@
+{
+  "name":"appbuilder-v2",
+  "version":"1.0.0",
+  "private":true,
+  "description":"AppBuilder website scanner prototype",
+  "scripts":{"start":"node server.js"},
+  "engines":{"node":">=18"}
+}
